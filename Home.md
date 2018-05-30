@@ -1,1 +1,1 @@
-Welcome to the SpaceFighter wiki!
+SpaceFighter is a simple top down arcade shooter that allows the player to move from side to side shooting at enemies that come from the top of the screen, as the game progresses the enemies get more difficult by altering their direction and rate of fire.
